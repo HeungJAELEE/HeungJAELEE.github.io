@@ -1819,6 +1819,60 @@ tbody td { color: var(--steel); font-size: 14px; }
 .preserved-home .portfolio-project--gait-check .portfolio-project__header { display: block; }
 .preserved-home .portfolio-gait-card-copy { max-width: 80ch; line-height: 1.8; }
 .preserved-project .gait-table-hint { display: none; }
+.preserved-project .gait-gif-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin: 22px 0 30px;
+}
+.preserved-project .gait-gif-card {
+  margin: 0;
+  border: 1px solid var(--line-strong);
+  background: var(--paper-raised);
+  display: flex;
+  flex-direction: column;
+}
+.preserved-project .gait-gif-card--wide {
+  grid-column: 1 / -1;
+}
+.preserved-project .gait-gif-card__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--line);
+  background: var(--blue-soft);
+  font: 640 12px/1.4 var(--mono);
+  color: var(--ink);
+}
+.preserved-project .gait-gif-card__badge {
+  color: var(--blue);
+  font-weight: 700;
+}
+.preserved-project .gait-gif-card__media {
+  display: grid;
+  place-items: center;
+  padding: 14px;
+  background: var(--muted);
+}
+.preserved-project .gait-gif-card__media img {
+  width: 100%;
+  max-width: 620px;
+  height: auto;
+  margin: 0 auto !important;
+  border: 1px solid var(--line);
+}
+.preserved-project .gait-gif-card figcaption {
+  padding: 12px 14px 14px;
+  border-top: 1px solid var(--line);
+  color: var(--steel);
+  font-size: 13.5px;
+  line-height: 1.65;
+}
+@media (max-width: 860px) {
+  .preserved-project .gait-gif-grid { grid-template-columns: 1fr; }
+}
 @media (max-width: 679px) {
   .preserved-project .gait-table-hint { display: block; color: var(--steel); font-size: 13px; }
 }
