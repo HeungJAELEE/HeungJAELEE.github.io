@@ -13,18 +13,18 @@ window.PROJECT_DEMOS.push(
     category: "배터리 제조",
     period: "FAT 2023.05–07 · SAT 2023.07–11",
     context: "NCM 50Ah 각형 Pilot Line",
-    lead: "기능완료 통보를 실제 Cell이 반복 생산될 수 있는 인수상태로 전환했습니다.",
+    lead: "공급사 기능완료 통보 단계를 실물 Cell 반복 생산 가능한 현장 인수(FAT·SAT·Pilot) 상태로 전환",
     summary: {
-      problem: "설비업체의 기능 완료와 실제 Pilot 생산 가능 상태 사이에 차이가 있었습니다.",
-      role: "핵심설비 11대와 주요공정 13개의 인수기준, FAT·SAT 검수, Punch 재시험과 초기 생산운영을 연결했습니다.",
-      outcome: "약 5일·약 1,000 Cell을 생산하고 초기 조립 결과 약 95%와 운영문서 이관까지 확인했습니다."
+      problem: "설비 공급사 기능 완료 통보와 실제 실물 Cell Pilot 생산 가능 조건 간 괴리 존재",
+      role: "핵심설비 11대·주요공정 13개 인수기준 수립, FAT·SAT 검수, Punch 재시험 및 초기 생산운영 총괄 연계",
+      outcome: "약 5일·약 1,000 Cell Pilot 생산, 초기 조립 결과 약 95% 달성(팀 결과) 및 운영 표준문서 이관 완료"
     },
     metrics: [
       ["인수 범위", "핵심설비 11대 · 주요공정 13개"],
       ["Pilot Run", "약 5일 · 약 1,000 Cell"],
       ["초기 조립 결과", "약 95%"]
     ],
-    limitation: "약 95%는 재작업 후 품질기준 충족품을 포함한 초기 팀 결과이며 FPY나 장기 양산수율을 뜻하지 않습니다.",
+    limitation: "약 95%는 재작업 후 품질기준 충족품을 포함한 초기 팀 결과 기준(단순 FPY·장기 양산수율과 구분)",
     asset: {
       src: "./assets/ncm-acceptance-flow.svg",
       alt: "인수기준에서 FAT, SAT, Punch 재시험, Pilot Run과 문서 이관으로 이어지는 NCM 설비 인수 흐름",
@@ -34,7 +34,7 @@ window.PROJECT_DEMOS.push(
       {
         kind: "flow",
         title: "설비 인수 흐름",
-        intro: "사양 확인으로 끝내지 않고 실제 Cell 생산과 운영문서 이관까지 하나의 Gate로 묶었습니다.",
+        intro: "단순 사양서 확인을 넘어 실물 Cell 생산 및 운영문서 이관까지 단일 인수 Gate로 통합",
         items: [
           ["01", "인수기준", "Cycle·안전·Sensor·Alarm·Interlock"],
           ["02", "FAT", "공급사 조건에서 기능과 반복동작 확인"],
@@ -47,7 +47,7 @@ window.PROJECT_DEMOS.push(
       {
         kind: "table",
         title: "4M 인수 위험분석",
-        intro: "설비 인수에서 문제가 생길 수 있는 위치를 작업·설비·반제품·검수방법으로 나눴습니다.",
+        intro: "설비 인수 단계의 잠재 리스크를 작업·설비·반제품·검수방법 4M 축으로 분해",
         columns: ["분석대상", "추정원인", "확인결과", "조치사항"],
         rows: [
           ["Man", "작업순서·점검자 판정 차이", "작업·검사 순서 통일 필요", "검수 Sheet와 작업순서 고정"],
@@ -59,7 +59,7 @@ window.PROJECT_DEMOS.push(
       {
         kind: "gates",
         title: "검증 Gate",
-        intro: "다음 단계로 넘어가기 전에 무엇을 확인했는지 보여주는 표입니다.",
+        intro: "후속 단계 진입 전 필수 검증 통과 조건 요약",
         items: [
           ["FAT", "기능·안전·Cycle·Sensor·Alarm·Interlock", "공급사 조치"],
           ["SAT", "설치·정렬·반제품 품질·작업자 안전", "현장 재시험"],
@@ -70,7 +70,7 @@ window.PROJECT_DEMOS.push(
       {
         kind: "outputs",
         title: "결과물",
-        intro: "인수 판단과 초기 생산운영에서 실제로 사용한 문서 항목입니다.",
+        intro: "설비 인수 판정 및 초기 Pilot 생산 운영 적용 표준 산출물",
         items: [
           ["FAT·SAT 검수표", "기능·안전·반복동작·반제품 품질 확인항목"],
           ["Punch List", "담당자·조치기한·재시험·종료조건"],
@@ -92,19 +92,19 @@ window.PROJECT_DEMOS.push(
     category: "로보틱스·설비",
     period: "2019.10–2022.03",
     context: "신규 기종 기술내재화 → 반복 Overhaul 운영",
-    lead: "고장품과 정상품의 차이를 Failure Mode로 정리하고 조립·정렬·Leak·부하검사를 표준 작업으로 전환했습니다.",
+    lead: "고장품·정상품 분해분석 기반 Failure Mode 도출 및 조립·정렬·Helium Leak·부하검사 표준 체계 구축",
     summary: {
-      problem: "Parts List와 조립·검사기준이 없어 정렬오차, Leak, 부하 Alarm과 Teaching 오류가 반복될 위험이 있었습니다.",
-      role: "분해분석, 정밀조립, Align·Encoder Zero, FARO·Helium Leak·부하 Cycle과 작업자 교육을 담당했습니다.",
-      outcome: "초도 Qual과 반복 Overhaul에 사용할 Parts List·SOP·Check Sheet·OJT 체계를 만들었습니다."
+      problem: "Parts List 및 조립·검사기준 부재로 정렬오차·진공 Leak·부하 Alarm·Teaching 오류 재발 위험 상존",
+      role: "분해분석, 정밀조립, Align·Encoder Zero 설정, FARO·Helium Leak·부하 Cycle 검증 및 작업자 OJT 수행",
+      outcome: "초도 Qual 승인 및 반복 Overhaul 운영용 Parts List·SOP·Check Sheet·OJT 표준체계 확립"
     },
     metrics: [],
-    limitation: "제조사·Model·내부 Setting·고객정보는 공개하지 않으며 출하증가 수치는 사용하지 않습니다.",
+    limitation: "보안 준수를 위해 제조사·Model·내부 Setting·고객사 정보 비식별화 처리(출하 증가 수치 미사용)",
     sections: [
       {
         kind: "flow",
         title: "Overhaul 작업 흐름",
-        intro: "구전 작업을 분해·조립·검사·현장 인수 순서로 고정했습니다.",
+        intro: "개별 구전 작업을 입고 분해·정밀조립·성능검사·현장 Setup 표준 순서로 고정",
         items: [
           ["01", "입고·분해", "상태기록과 Failure Mode 확인"],
           ["02", "세척·부품", "Bearing·Belt·Motor·소모품 점검"],
@@ -117,7 +117,7 @@ window.PROJECT_DEMOS.push(
       {
         kind: "table",
         title: "4M Failure Mode 분석",
-        intro: "검사결과가 기준을 벗어났을 때 되돌아갈 위치를 4M으로 정리했습니다.",
+        intro: "성능검사 기준 이탈 시 역추적·재조립 기준 위치를 4M 축으로 정의",
         columns: ["분석대상", "추정원인", "확인결과", "조치사항"],
         rows: [
           ["Man", "구전 조립순서·작업자별 Align 차이", "재발 관리요인", "작업순서·교육·Check Sheet"],
@@ -129,7 +129,7 @@ window.PROJECT_DEMOS.push(
       {
         kind: "split",
         title: "대표 검사축",
-        intro: "조립 품질을 기구 정렬, 진공 건전성, 반복 구동 세 축으로 확인했습니다.",
+        intro: "조립 완료 품질의 기구 정렬·진공 건전성·반복 부하 구동 3대 검증 축",
         panels: [
           ["정렬·반복정밀도", ["Arm Align과 Encoder Zero 확인", "FARO 기준 위치·직진도 대조", "Teaching 위치 반복 확인"]],
           ["Leak·부하 Cycle", ["Helium Leak로 기밀상태 확인", "부하 구동 중 Alarm·진동 확인", "검사결과가 맞지 않으면 조립단계로 회귀"]]
@@ -138,7 +138,7 @@ window.PROJECT_DEMOS.push(
       {
         kind: "outputs",
         title: "결과물",
-        intro: "신규 기종의 0→1 기술내재화와 반복 Overhaul에 사용한 문서 항목입니다.",
+        intro: "신규 기종 0→1 기술내재화 및 반복 Overhaul 현장 적용 표준문서",
         items: [
           ["Parts List", "교체부품·소모품·구성품 식별"],
           ["SOP", "분해·세척·정밀조립·정렬·검사순서"],
@@ -160,19 +160,19 @@ window.PROJECT_DEMOS.push(
     category: "제조 판단",
     period: "2018.10–2019.12",
     context: "국책과제 Scale-up 검증",
-    lead: "시간 단축보다 표면손상·Particle·재사용성·EHS를 우선해 Scale-up 중단 기준을 남겼습니다.",
+    lead: "단순 처리시간 단축 대신 표면손상·Particle·재사용성·EHS 기준을 우선 적용해 양산 Scale-up 중단(Gate-Stop) 결정",
     summary: {
-      problem: "배기 인프라 제약으로 약액을 배제한 채 물+초음파 Scale-up을 진행하면서 표면손상과 Particle 위험이 나타났습니다.",
-      role: "Lab·실물시험, 조도·현미경·SEM–EDS·Particle 분석으로 손상기전과 구조한계를 확인했습니다.",
-      outcome: "Scale-up을 중단하고 기존공정으로 회귀했으며 차기 R&D의 설계·품질·EHS Gate를 정리했습니다."
+      problem: "배기 인프라 제약에 따른 약액 배제 및 물+초음파 단독 Scale-up 진행 중 표면 Erosion 손상·Particle 위험 발생",
+      role: "Lab·실물 비교시험 및 표면조도·현미경·SEM–EDS·Particle 분석을 통한 손상기전·기구 구조한계 규명",
+      outcome: "양산 Scale-up 중단 및 기존 공정 회귀 결정, 차기 R&D 사전 설계·품질·EHS 검증 Gate 제정"
     },
     metrics: [],
-    limitation: "서로 다른 시험조건의 3일·8시간·1.5일을 동일조건 개선율로 계산하지 않습니다.",
+    limitation: "시험 조건이 상이한 처리시간(3일·8시간·1.5일) 간 단순 동일조건 개선율 환산 배제",
     sections: [
       {
         kind: "flow",
         title: "실패분석 흐름",
-        intro: "성공 수치가 아니라 어떤 증거로 중단을 결정했는지 순서대로 보여줍니다.",
+        intro: "실측 손상 분석 데이터 기반 양산 전환 중단(Gate-Stop) 의사결정 시퀀스",
         items: [
           ["01", "제약 확인", "배기 인프라 미구축·약액 배제"],
           ["02", "Lab 시험", "물+초음파 박리 가능성 확인"],
@@ -185,7 +185,7 @@ window.PROJECT_DEMOS.push(
       {
         kind: "table",
         title: "4M 원인축소",
-        intro: "확인하지 않은 항목은 임의로 정상 처리하지 않고 분석 범위를 그대로 표시했습니다.",
+        intro: "미확인 인자의 임의 정상 판정을 배제한 4M 실측 원인 분해표",
         columns: ["분석대상", "추정원인", "확인결과", "조치사항"],
         rows: [
           ["Man", "작업자·취급 편차", "작업자 입력의 특이사항 없음", "기존 작업기준 유지"],
@@ -197,7 +197,7 @@ window.PROJECT_DEMOS.push(
       {
         kind: "gates",
         title: "Stop Gate",
-        intro: "처리시간만 통과해도 채택하지 않도록 중단판정 기준을 분리했습니다.",
+        intro: "처리시간 단축 단독 채택 방지를 위한 4대 필수 Stop Gate 기준",
         items: [
           ["표면", "조도·미세손상·Erosion이 허용범위인지", "미충족 시 중단"],
           ["Particle", "박리 후 오염과 재부착 위험이 없는지", "미충족 시 중단"],
@@ -208,7 +208,7 @@ window.PROJECT_DEMOS.push(
       {
         kind: "outputs",
         title: "결과물",
-        intro: "실패를 성과처럼 꾸미지 않고 차기 시험의 중단·재설계 조건으로 전환했습니다.",
+        intro: "실패 원인을 차기 설비 상세설계 진입 전 중단·재설계 검증 기준으로 전환한 산출물",
         items: [
           ["실패분석 보고서", "현상·시험조건·손상분석·원인흐름"],
           ["중단판정", "Scale-up 중단과 기존공정 회귀 근거"],

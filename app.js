@@ -12,74 +12,74 @@
     ["ncm-fat-sat", {
       title: "NCM Pilot Line Handover",
       summary: {
-        problem: "There was a gap between the equipment supplier's declaration of functional completion and the point at which pilot production could actually run.",
-        role: "I connected the acceptance criteria for 11 core systems and 13 major processes with FAT/SAT inspection, punch-list retesting, and initial production operations.",
-        outcome: "Over about five days, approximately 1,000 cells were produced; the initial assembly result was about 95%, and the operating documents were handed over."
+        problem: "Gap between supplier functional-completion sign-off and repeatable cell-level pilot production readiness",
+        role: "Acceptance criteria across 11 core systems and 13 processes, FAT/SAT verification, punch retesting, and initial pilot run coordination",
+        outcome: "~1,000-cell 5-day pilot run, ~95% initial assembly result (team metric including rework), and operating standard handover"
       },
-      lead: "I converted the supplier's functional-completion notice into an accepted state in which actual cells could be produced repeatedly."
+      lead: "Converted supplier functional sign-off into verified cell-level pilot production readiness across 11 core systems and 13 processes"
     }],
     ["robot-overhaul-standardization", {
       title: "Vacuum Robot Overhaul Standardization",
       summary: {
-        problem: "Without a parts list or assembly and inspection standards, alignment error, leakage, load alarms, and teaching errors could recur.",
-        role: "I handled teardown analysis, precision assembly, alignment and encoder-zero setting, FARO and helium-leak checks, load-cycle tests, and operator training.",
-        outcome: "I established the parts list, SOP, check sheets, and OJT system used for initial qualification and repeat overhauls."
+        problem: "Lack of parts lists and assembly/inspection standards risking field alignment drift, vacuum leaks, load alarms, and teaching errors",
+        role: "Teardown failure-mode analysis, precision assembly, arm alignment/encoder-zero, FARO & helium-leak verification, load-cycle testing, and OJT",
+        outcome: "Standardized parts lists, FMEA-linked SOPs, control check sheets, and OJT framework for initial qual and repeat overhauls"
       },
-      lead: "I organized the differences between failed and normal units by failure mode and converted assembly, alignment, leak, and load testing into standard work."
+      lead: "Failure-mode teardown analysis and FMEA-based standardization of precision assembly, FARO alignment, helium-leak, and load-cycle gates"
     }],
     ["diffuser-scaleup-failure", {
       title: "Diffuser Scale-Up Production Introduction Failure",
       summary: {
-        problem: "Because exhaust-infrastructure constraints forced scale-up with water and ultrasonics instead of chemicals, surface-damage and particle risks appeared.",
-        role: "I used lab and full-size trials plus roughness, microscopy, SEM–EDS, and particle analysis to confirm the damage mechanism and structural limits.",
-        outcome: "The scale-up was stopped and the previous process restored; design, quality, and EHS gates were defined for the next R&D stage."
+        problem: "Fume-exhaust infrastructure constraints forced chemical-free ultrasonic water stripping, inducing cavitation erosion and particle generation",
+        role: "Lab vs. full-scale verification via roughness, optical/SEM–EDS microscopy, and particle analysis to isolate fixed-transducer structural limits",
+        outcome: "Issued Gate-Stop decision, reverted to baseline process, and established pre-design oscillation, surface, particle, and EHS gates"
       },
-      lead: "I prioritized surface damage, particles, reusability, and EHS over cycle-time reduction and documented the scale-up stop criteria."
+      lead: "Gate-Stop decision prioritizing cavitation erosion, particle control, part reusability, and EHS readiness over raw stripping speed"
     }],
     ["welding-vision-ai", {
       title: "Welding Vision AI Decision Criteria",
       summary: {
-        problem: "Differences in lighting, background, and distance between training images and directly captured images made report-level performance alone insufficient to explain field decision readiness.",
-        role: "I planned the project, modeled the AI, evaluated field-representative samples, and established threshold-based miss and false-positive criteria.",
-        outcome: "The team connected the FastAPI and PWA demo flow; I compared recall and FPR on a limited evaluation set and defined field-oriented decision criteria."
+        problem: "Lighting, angle, and background domain shift between public datasets and shop-floor weld photos degraded baseline field recall to 15.84%",
+        role: "Project planning, domain-aligned augmentation, 2-model ensemble selection (ResNet-50 + DeiT-Small), and miss-averse threshold optimization",
+        outcome: "FastAPI/PWA team integration and threshold 0.40 operating point achieving 0 misses (100% recall, 16.30% FPR) on the project evaluation set"
       },
-      lead: "Instead of optimizing a single accuracy score, I designed decision criteria that separate defects that must not be missed from cases requiring reinspection in field images."
+      lead: "Domain-gap diagnosis, lightweight 2-model ensemble selection, and zero-escape threshold design (0.40) for shop-floor weld inspection"
     }],
     ["giga-press-dx", {
       title: "GIGA Press Virtual Factory Expansion",
       summary: {
-        problem: "Equipment operation, control signals, monitoring screens, and production history were separated, making it difficult to evaluate expansion scenarios against the same data.",
-        role: "I handled project planning and report writing, the OPC UA and data-collection segment, production-metric definitions, and the link between Digital Twin data and the analytical model.",
-        outcome: "The team verified end-to-end communication from Factory I/O through PLC, SCADA, and SQLite, and identified an approximately one-second delay at the T-junction as a bottleneck candidate."
+        problem: "Disconnected PLC states, SCADA screens, and production logs prevented consistent bottleneck evaluation across expansion scenarios",
+        role: "10-person team lead & integration architect: scenario state model, OPC UA tag/timestamp contract, KPI definitions, and read-only AI advisory boundary",
+        outcome: "End-to-end Factory I/O–PLC–OPC UA–SCADA–SQLite–Web team demonstration and identification of ~1 s T-junction bottleneck candidate"
       },
-      lead: "I linked virtual-equipment signals through PLC, OPC UA, SCADA, and historical data to create a scenario for reviewing production flow and bottlenecks before factory expansion."
+      lead: "Integrated Factory I/O–PLC–OPC UA–SCADA–SQLite data pipeline and read-only AI advisory architecture for pre-expansion bottleneck review"
     }],
     ["robot-json-omniverse", {
       title: "Indy7 Digital Twin",
       summary: {
-        problem: "Teaching coordinates, programs, and I/O were split across the pendant and separate files, making PC editing, execution-history review, and Twin integration difficult.",
-        role: "I planned the project and implemented the Robot A/B/C work sequence, Teaching JSON, PC HMI, controller connection, and forward-kinematics Twin.",
-        outcome: "The team completed an integrated demonstration from QR verification through Robot A, Vision, Robot B, Vision, and Robot C, connecting robot-data editing, execution, and status review."
+        problem: "Robot teaching coordinates, move parameters, and I/O logic fragmented across teach pendants and JSON files without unified PC editing or Twin sync",
+        role: "Overall planning, Robot A/B/C job & handover sequences, lossless Teaching JSON round-trip editor, controller command queue, and FK Web Twin",
+        outcome: "Physical 3-robot + Vision cell team demo and public software architecture linking 4-page PC-HMI, MQTT/DB runtime state, and read-only 3D Twin"
       },
-      lead: "I implemented a team system that exports robot Teaching data to JSON for PC editing and connects controller execution status with a read-only Web Twin."
+      lead: "Lossless Indy7 Teaching JSON PC-HMI editor, single-authority robot controller runtime, and DH-based read-only Web Digital Twin"
     }],
     ["ontology-construction", {
       title: "Manufacturing Knowledge Search LLM Wiki",
       summary: {
-        problem: "Process, equipment, and quality knowledge was split across documents and projects, so the same relationships had to be found and organized repeatedly.",
-        role: "I built the Markdown and YAML knowledge registry, Graphfy relationship graph, incremental RAG and search/reranking flow, local-model drafts, and review gate.",
-        outcome: "I converted fragmented knowledge relationships into a connected graph and locally generated and reviewed three manufacturing-review drafts with supporting search evidence."
+        problem: "Dispersed process, equipment, and quality markdown files caused repeated manual retrieval and re-drafting of root-cause reports and specs",
+        role: "Markdown/YAML canonical ledger, Graphfy ontology graph, incremental ChromaDB/BGE-M3 + reranker pipeline, and Gemma 12B draft + review gate",
+        outcome: "Connected ontology graph with source readback and 3 locally generated evidence-linked engineering drafts under human review gates"
       },
-      lead: "I implemented a local search structure that links dispersed manufacturing documents through shared relationships, retrieves relevant evidence, and drafts material for engineer review."
+      lead: "Markdown/YAML manufacturing ontology graph, incremental BGE-M3/ChromaDB RAG core, and evidence-linked local LLM engineering draft pipeline"
     }],
     ["ai-authority-evidence-plane", {
       title: "AX Transformation AI Agent Platform",
       summary: {
-        problem: "Each manufacturing decision required time, lot, tag, and quality criteria to be reconciled again, while the evidence and authority behind analytical actions were difficult to trace.",
-        role: "I directly designed the product definition, data and integration architecture, process/quality/production analysis, separation of control from analysis, and approval, readback, and recovery gates.",
-        outcome: "I assembled the document-writing function, validator, and implementation-to-verification bindings as a local foundation, while separating the gates required for an operational runtime transition."
+        problem: "Repeated manual alignment of cross-system time/lot/tag records and unclear authority boundaries between AI recommendations and shop-floor execution",
+        role: "Product definition, 5-domain read-only/execution architecture, multi-perspective synthesis rules, human approval, and PLC/MES readback gates",
+        outcome: "4 document routes + validator and local architecture foundation binding 13 domains, 111 units, 1,837 checks, and 47 Node.js 24 verifications"
       },
-      lead: "Rather than stopping at a screen that aggregates MES, PLC, quality, and standard information, I designed a structure that verifies evidence and authority before execution under human approval."
+      lead: "5-domain manufacturing decision-support architecture enforcing source-evidence linkage, human approval, isolated execution, and PLC/MES readback"
     }]
   ]);
 
@@ -164,8 +164,8 @@
       cardDetail: "기술사례 보기",
       filters: { manufacturing: "제조 성과", judgment: "실패 사례", dx: "제조 DX", ax: "제조 AX", personal: "개인 프로젝트" },
       allProjects: (count) => `전체 ${count}건 프로젝트`,
-      galleryHeading: "문제를 어떻게 다시 정의하고<br>검증했는지 보여줍니다.",
-      galleryLead: "처음 보인 현상을 곧바로 원인으로 단정하지 않았습니다. 설비 상태와 측정 신뢰성을 먼저 확인하고, 4M 후보를 나눈 뒤 같은 조건에서 재시험한 과정을 프로젝트별로 정리했습니다.",
+      galleryHeading: "문제 재정의·원인 검증·표준화<br>엔지니어링 기술사례집",
+      galleryLead: "초기 현상의 성급한 원인 단정을 배제하고, 측정 신뢰성(MSA)·설비 기구 정렬 선행 확보 → 4M/5M+1E 인자 분리 → 동일 조건 실물 재시험 → SOP·QCP·P-FMEA 표준화로 이어진 23건의 기술사례 요약.",
       frameworkAria: "핵심 문제 해결 체계",
       framework: [
         ["Define:", "직면한 문제와 책임 범위(R&R)를 명확히 정의"],
@@ -178,9 +178,9 @@
       tableSuffix: " 표",
       tocAria: "페이지 목차",
       tableScrollAria: "표 가로 스크롤 영역",
-      homeHeroTitle: "데이터를 기반으로 현상을 분석하고 문제를 해결해 왔습니다.",
-      homeHeroTitleLines: ["데이터를 기반으로 현상을 분석하고", "문제를 해결해 왔습니다."],
-      homeHeroDescription: "이차전지 조립라인, 디스플레이 공정부품, 진공 이송로봇 현장에서 9년 4개월간 공정 개발과 설비 인수, 양산 안정화를 맡았습니다. 공정 문제가 생기면 조건부터 바꾸지 않고 수율 집계 기준과 측정 시스템(MSA), 설비 정렬 상태부터 확인합니다. 2170 원통형 배터리 라인에서는 공정별 5M+1E 비교 시험과 Vision 검사기준 재설정을 진행해 2024년 12월 팀 월평균 실질 양품수율 98.7% 달성에 기여했고, 확인된 조건은 Recipe·작업표준서·QCP·P-FMEA에 반영했습니다.",
+      homeHeroTitle: "데이터·측정 신뢰성 기반 제조 공정 최적화 및 양산 기술 표준화",
+      homeHeroTitleLines: ["데이터·측정 신뢰성 기반", "제조 공정 최적화 및 기술 표준화"],
+      homeHeroDescription: "이차전지 조립라인·디스플레이 공정부품·진공 이송로봇 분야 9년 4개월 실무 경력(공정 개발 · 설비 FAT/SAT 인수 · 양산 수율 안정화). 조건 변경 전 수율 분모 정의·측정시스템 신뢰성(MSA)·설비 기구 정도 선행 검증 원칙 적용. 2170 원통형 라인 공정별 5M+1E 비교 시험 및 Vision 판정기준 재설정으로 2024년 12월 월평균 실질 양품수율 98.7%(팀 실적) 달성 기여 및 Recipe·SOP·QCP·P-FMEA 직접 제·개정 수행.",
       portraitDomain: "배터리 · 디스플레이 · 진공로봇 현장 실무",
       yieldChartStartLabel: "2170 월평균 실질 양품수율",
       yieldChartEndLabel: "2024년 12월",
@@ -188,8 +188,8 @@
       yieldChartDescription: "2024년 12월 월평균 실질 양품수율 98.7%.",
       yieldFeaturedResult: "2024년 12월 월평균 실질 양품수율 98.7%",
       yieldExperience: "생산·품질·설비·개발의 담당·기한·재시험 기준을 운영해 2024년 12월 월평균 실질 양품수율 98.7%의 팀 결과에 기여하고 MSA 기준·SOP·QCP·P-FMEA·검사기준을 직접 개정",
-      featuredDescription: "제조 개선, 데이터 활용과 산업 연계 AI 프로젝트 7건입니다.",
-      featuredNote: "대표 프로젝트 7건을 먼저 보여드립니다. 전체 프로젝트는 기술사례 목록에서 확인할 수 있습니다.",
+      featuredDescription: "양산 공정 개선 · 설비 인수 · 고객 Qual · 제조 DX/AX 및 산업 연계 AI 대표 기술사례 7선",
+      featuredNote: "핵심 대표 과제 7건 요약 수록 · 전체 23건 상세 보고서는 기술사례 목록에서 열람 가능",
       detailDocumentSuffix: "기술사례",
       backToGallery: "전체 기술사례로 돌아가기",
       detailFooter: "제조·공정기술 프로젝트 기술사례",
@@ -213,8 +213,8 @@
       cardDetail: "View Case Study",
       filters: { manufacturing: "Manufacturing Results", judgment: "Failure Case", dx: "Manufacturing DX", ax: "Manufacturing AX", personal: "Personal Projects" },
       allProjects: (count) => `All ${count} Projects`,
-      galleryHeading: "How I reframed each problem<br>and verified the cause.",
-      galleryLead: "I did not treat the first visible symptom as the root cause. Each case shows how I checked equipment condition and measurement reliability, separated the 4M candidates, and retested under comparable conditions.",
+      galleryHeading: "Problem Reframing, Verification<br>&amp; Standardization Casebook",
+      galleryLead: "23 engineering case reports structured around baseline MSA &amp; mechanical alignment verification, 4M/5M+1E factor isolation, controlled cell/part retesting, and SOP/QCP/P-FMEA standardization.",
       frameworkAria: "Core problem-solving framework",
       framework: [
         ["Define:", "Define the problem and the boundary of responsibility (R&R)"],
@@ -227,9 +227,9 @@
       tableSuffix: " table",
       tocAria: "Page contents",
       tableScrollAria: "Horizontally scrollable table",
-      homeHeroTitle: "Analyzing shop-floor conditions with data to solve root causes.",
-      homeHeroTitleLines: ["Analyzing shop-floor conditions with data", "to solve root causes."],
-      homeHeroDescription: "Across nine years and four months in cylindrical and prismatic battery lines, display process components, and vacuum transfer robots, I have handled process development, equipment FAT/SAT, and production stabilization. When defects occur, I verify yield definitions, measurement system reliability (MSA), and mechanical alignment before changing process parameters. On the 2170 battery line, controlled 5M+1E trials and Vision criteria updates contributed to a 98.7% monthly average good-cell yield in December 2024, with verified settings standardized across Recipes, SOPs, QCPs, and P-FMEAs.",
+      homeHeroTitle: "Data-Driven Process Optimization &amp; Production Standardization",
+      homeHeroTitleLines: ["Data-Driven Process Optimization", "& Production Standardization"],
+      homeHeroDescription: "9 years 4 months of field engineering across Li-ion battery assembly, display chamber components, and vacuum transfer robots (process development, FAT/SAT equipment handover, and yield stabilization). Enforces yield-denominator alignment, MSA verification, and mechanical accuracy checks prior to recipe adjustments — contributing to a 98.7% monthly average good-cell yield (Dec 2024 team result) on the 2170 line and standardizing verified windows across Recipes, SOPs, QCPs, and P-FMEAs.",
       portraitDomain: "Battery · Display · Vacuum-Robot Field Engineering",
       yieldChartStartLabel: "2170 monthly average good-cell yield",
       yieldChartEndLabel: "December 2024",
@@ -237,8 +237,8 @@
       yieldChartDescription: "Monthly average good-cell yield of 98.7% in December 2024.",
       yieldFeaturedResult: "98.7% monthly average good-cell yield · December 2024",
       yieldExperience: "Managed cross-team owners, deadlines, and retest criteria, contributing to the December 2024 team result of 98.7% monthly average good-cell yield; directly revised MSA criteria, SOP, QCP, P-FMEA, and inspection standards.",
-      featuredDescription: "Seven selected projects in manufacturing improvement, data application, and industry-linked AI.",
-      featuredNote: "These seven projects are shown first. The complete portfolio is available under Technical Cases.",
+      featuredDescription: "Seven representative case reports spanning yield stabilization, FAT/SAT, customer qual, DX/AX, and industry-linked AI",
+      featuredNote: "Summary of 7 flagship cases · Full 23-project technical archive available under Technical Cases",
       detailDocumentSuffix: "Case Study",
       backToGallery: "Back to All Case Studies",
       detailFooter: "Manufacturing & process engineering project case study",
@@ -1483,6 +1483,10 @@
     "ai-unemployment-qna": {
       profile: "personal-service",
       roles: ["problem", "primary-flow", "architecture", "ownership", "result"]
+    },
+    "gait-check": {
+      profile: "vision-deployment",
+      roles: ["problem", "validation", "analysis", "architecture", "validation", "result"]
     }
   };
 
