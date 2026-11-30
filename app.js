@@ -1486,7 +1486,7 @@
     },
     "gait-check": {
       profile: "vision-deployment",
-      roles: ["problem", "validation", "analysis", "architecture", "validation", "result"]
+      roles: ["overview", "problem", "validation", "analysis", "architecture", "validation", "result"]
     }
   };
 

@@ -46,8 +46,8 @@ window.PROJECT_DEMOS.push(
       },
       {
         kind: "ownership",
-        title: "팀 역할과 내 책임 경계",
-        intro: "팀 공동 시연 범위와 본인 직접 수행 영역(AI 모델링·판정기준 설계) 책임 경계",
+        title: "팀 역할 및 담당 업무 분장",
+        intro: "팀 공동 시연 범위와 본인 직접 수행 영역(AI 모델링·판정기준 설계) 담당 범위",
         columns: [
           ["TEAM OBJECTIVE", "용접 실기품 스마트폰 촬영 및 웹 기반 AI 판정·위치 확인 교육용 PoC 구현"],
           ["MY RESPONSIBILITY", "전체 기획, AI 모델 학습·경량 앙상블 선정, 현장성 Sample 평가 및 Threshold 미검출 기준 수립"],
@@ -145,7 +145,7 @@ window.PROJECT_DEMOS.push(
       },
       {
         kind: "ownership",
-        title: "팀 역할과 내 책임 경계",
+        title: "팀 역할 및 담당 업무 분장",
         intro: "10인 팀 통합 구현 목표와 본인 직접 수행 범위(기획·OPC UA 데이터 계약·분석 연계) 구분",
         columns: [
           ["TEAM OBJECTIVE", "가상설비·PLC·SCADA·이력 DB 연동을 통한 공장 확장 전 생산흐름 검토용 교육 PoC 구축"],
@@ -240,7 +240,7 @@ window.PROJECT_DEMOS.push(
       },
       {
         kind: "ownership",
-        title: "팀 역할과 내 책임 경계",
+        title: "팀 역할 및 담당 업무 분장",
         intro: "팀 물리 Cell 통합 범위와 본인 직접 구현 영역(Robot Job·JSON·HMI·Controller·Twin) 구분",
         columns: [
           ["TEAM OBJECTIVE", "QR·Robot·Vision·PLC·DB 통합 연동을 통한 자동차 부품 조립·검사 상태 추적 시연 완성"],

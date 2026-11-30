@@ -16,7 +16,7 @@ window.PROJECT_DEMOS.push(
     lead: "분산 제조문서의 Markdown·YAML 관계 그래프 연결 및 증분 RAG·Reranker 기반 엔지니어 검토용 문서 초안 생성 로컬 프로토타입 구현",
     summary: {
       problem: "공정·설비·품질 기술문서의 폴더·용어 분산으로 인해 과거 사례 역추적 및 보고서·Spec 재정리 공수 반복 발생",
-      role: "Markdown·YAML 지식원장, Graphfy 관계망 시각화, ChromaDB·BGE-M3 증분 RAG·Reranker 및 Gemma 12B 초안 생성·검토 Gate 직접 구축",
+      role: "Markdown·YAML 기준 문서, Graphfy 관계망 시각화, ChromaDB·BGE-M3 증분 RAG·Reranker 및 Gemma 12B 초안 생성·검토 Gate 직접 구축",
       outcome: "분산 제조지식의 관계망 그래프 연결 및 원문 근거 기반 엔지니어링 검토 초안 3건 로컬 생성·검증 완료"
     },
     metrics: [
@@ -34,7 +34,7 @@ window.PROJECT_DEMOS.push(
       {
         kind: "flow",
         title: "문서가 답변으로 이어지는 흐름",
-        intro: "지식원장 정합성 유지 하에 관계 탐색·증분 색인·재정렬을 거쳐 검토용 초안을 도출하는 파이프라인",
+        intro: "기준 문서 정합성 유지 하에 관계 탐색·증분 색인·재정렬을 거쳐 검토용 초안을 도출하는 파이프라인",
         items: [
           ["01", "지식 등록", "Markdown·YAML에 출처와 상태 기록"],
           ["02", "관계 연결", "공정·설비·품질·문서 관계 생성"],
@@ -47,7 +47,7 @@ window.PROJECT_DEMOS.push(
       {
         kind: "architecture",
         title: "지식·검색·생성 구조",
-        intro: "정본 지식원장(Markdown)·관계 탐색(Graphfy)·벡터 색인(Chroma)·초안 생성(LLM) 계층별 책임 분리 구조",
+        intro: "정본 기준 문서(Markdown)·관계 탐색(Graphfy)·벡터 색인(Chroma)·초안 생성(LLM) 계층별 책임 분리 구조",
         items: [
           ["SOURCE", "Markdown·YAML", "지식내용·출처·상태의 기준"],
           ["RELATION", "Graphfy", "공정·설비·문서 관계 탐색"],
