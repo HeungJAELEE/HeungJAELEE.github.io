@@ -37,10 +37,12 @@ jobs:
               'posts/index.html': '#gallery',
               'posts/battery-2170-pilot/index.html': '#battery-2170-pilot',
               'posts/ai-authority-evidence-plane/index.html': '#ai-authority-evidence-plane',
+              'posts/gait-check/index.html': '#gait-check',
               'en/index.html': '#home',
               'en/posts/index.html': '#gallery',
               'en/posts/battery-2170-pilot/index.html': '#battery-2170-pilot',
               'en/posts/ai-authority-evidence-plane/index.html': '#ai-authority-evidence-plane',
+              'en/posts/gait-check/index.html': '#gait-check',
           }
           required_assets = [
               'base.css',
@@ -51,16 +53,18 @@ jobs:
               'revised-content-ko.js',
               'revised-content-en.js',
               'naturalize-all-projects.js',
+              'data-gait-check.js',
               'mermaid-init.js',
           ]
 
           for relative_path, route in route_checks.items():
               text = (root / relative_path).read_text(encoding='utf-8')
               assert re.search(r'id=(?:"app"|app)', text), f'{relative_path}: application root'
-              assert './components.css?v=20260908-portrait-color' in text, f'{relative_path}: stylesheet version'
-              assert './app.js?v=20260908-portrait-color' in text, f'{relative_path}: runtime version'
-              assert './revised-content-ko.js?v=20260908-portrait-color' in text, f'{relative_path}: Korean bundle'
-              assert './revised-content-en.js?v=20260908-portrait-color' in text, f'{relative_path}: English bundle'
+              assert './components.css?v=20261130-clean-gait' in text, f'{relative_path}: stylesheet version'
+              assert './data-gait-check.js?v=20261130-clean-gait' in text, f'{relative_path}: gait-check bundle'
+              assert './app.js?v=20261130-clean-gait' in text, f'{relative_path}: runtime version'
+              assert './revised-content-ko.js?v=20261130-clean-gait' in text, f'{relative_path}: Korean bundle'
+              assert './revised-content-en.js?v=20261130-clean-gait' in text, f'{relative_path}: English bundle'
               assert route in text, f'{relative_path}: route {route}'
 
           for name in required_assets:
@@ -92,7 +96,14 @@ jobs:
               'practical-work-guide.png',
           ]:
               assert (root / 'assets/source/projects/seolbi-learning' / name).is_file(), name
+          for name in [
+              'retriever-4s77.jpg',
+              'retriever-5s43.jpg',
+              'test-318.png',
+          ]:
+              assert (root / 'assets/source/projects/gait-check' / name).is_file(), name
           json.loads((root / 'index.json').read_text(encoding='utf-8'))
+          json.loads((root / 'en/index.json').read_text(encoding='utf-8'))
 
           xml_files = list(root.rglob('*.xml'))
           assert xml_files, 'No XML files found'

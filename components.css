@@ -1787,3 +1787,38 @@ tbody td { color: var(--steel); font-size: 14px; }
   }
   .preserved-project .project-resources { padding-inline: 14px; }
 }
+
+/* Structured framework banner above step rails (replaces raw *...* markdown strings) */
+.preserved-project .portfolio-framework-banner {
+  display: grid;
+  gap: 6px;
+  max-width: 78ch;
+  margin: 0 0 18px;
+}
+.preserved-project .portfolio-framework-kicker {
+  display: block;
+  color: var(--blue);
+  font: 640 11px/1.45 var(--mono);
+  letter-spacing: 0.04em;
+}
+.preserved-project .portfolio-framework-banner > strong {
+  display: block;
+  color: var(--ink);
+  font: 680 clamp(17px, 1.7vw, 20px)/1.4 var(--display);
+  letter-spacing: -0.02em;
+}
+.preserved-project .portfolio-framework-note {
+  display: block;
+  color: var(--steel);
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+/* The industry-linked case reuses the existing featured-card layout. */
+.preserved-home .portfolio-project--gait-check { grid-column: 1 / -1; }
+.preserved-home .portfolio-project--gait-check .portfolio-project__header { display: block; }
+.preserved-home .portfolio-gait-card-copy { max-width: 80ch; line-height: 1.8; }
+.preserved-project .gait-table-hint { display: none; }
+@media (max-width: 679px) {
+  .preserved-project .gait-table-hint { display: block; color: var(--steel); font-size: 13px; }
+}

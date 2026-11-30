@@ -818,7 +818,7 @@
   &lt;div class=&#34;project-case-summary__grid&#34;&gt;
     &lt;section aria-labelledby=&#34;project-case-problem-battery-2170-pilot&#34;&gt;
       &lt;h3 id=&#34;project-case-problem-battery-2170-pilot&#34;&gt;해결하려던 문제&lt;/h3&gt;
-      &lt;p&gt;초기 실질 양품수율이 약 40%였고 생산·품질·설비가 서로 다른 분모와 불량 기준을 보고 있어 원인과 우선순위를 합의하기 어려웠습니다.&lt;/p&gt;
+      &lt;p&gt;설비 표시수율과 사후 전수검사 양품수율이 달랐고 생산·품질·설비가 서로 다른 분모와 불량 기준을 보고 있어 원인과 우선순위를 합의하기 어려웠습니다.&lt;/p&gt;
     &lt;/section&gt;
 
     &lt;section aria-labelledby=&#34;project-case-role-battery-2170-pilot&#34;&gt;
@@ -831,7 +831,7 @@
       &lt;h3 id=&#34;project-case-result-battery-2170-pilot&#34;&gt;확인된 결과·현재 단계&lt;/h3&gt;
       &lt;ul class=&#34;project-case-summary__claims&#34;&gt;&lt;li&gt;
               &lt;span&gt;측정 결과 · 팀 결과&lt;/span&gt;
-              &lt;strong&gt;확인 범위의 실질 양품수율 약 40%→98.7%&lt;/strong&gt;
+              &lt;strong&gt;확인 범위의 실질 양품수율 98.7% (2024.12 월평균)&lt;/strong&gt;
             &lt;/li&gt;&lt;li&gt;
               &lt;span&gt;확인된 산출물 · 개인 역할&lt;/span&gt;
               &lt;strong&gt;확정 조건을 SOP·QCP·P-FMEA·검사기준과 교육자료에 반영&lt;/strong&gt;

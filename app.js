@@ -93,7 +93,7 @@
       brandAria: "포트폴리오 메인으로 이동",
       navAria: "포트폴리오 탐색",
       nav: { about: "소개", projects: "프로젝트", experience: "경력", skills: "핵심 역량", education: "교육", cases: "기술사례" },
-      groups: { manufacturing: "제조 성과", judgment: "실패 사례", dx: "제조 DX", ax: "제조 AX", personal: "개인 프로젝트" },
+      groups: { manufacturing: "제조 성과", judgment: "실패 사례", dx: "제조 DX", ax: "제조 AX", personal: "개인 프로젝트", industry: "산업 연계 AI" },
       companies: {
         "amat-akt-qual": "와이엠씨", "battery-2170-pilot": "금양", "battery-25p-lfp-development": "금양",
         "battery-4695-production-transition": "금양", "battery-tabless-concept": "금양", "can-supplier-pilot-transition": "금양",
@@ -106,12 +106,12 @@
         "amat-akt-qual": "글로벌 장비사 기술&품질 Qual Audit 승인",
         "battery-2170-pilot": "2170 양산 수율 안정화",
         "battery-25p-lfp-development": "LFP Power Cell 개발",
-        "battery-4695-production-transition": "4695 조립 라인 정상화 및 양산 체제 구축",
-        "battery-tabless-concept": "2170 Tabless 셀 개발 (Pilot Lv)",
+        "battery-4695-production-transition": "4695 조립라인 주요 설비 정상화 및 제한 생산 검증",
+        "battery-tabless-concept": "차세대 2170 Tabless 셀 선행 제조 검증 (A Sample)",
         "can-supplier-pilot-transition": "2170 Can 공급사 이원화 프로젝트",
         "diffuser-scaleup-failure": "Diffuser Scale-up 양산 도입 실패사례",
         "ncm-pre-forming-validation": "Short 방지를 위한 신규 공정 개발",
-        "ai-authority-evidence-plane": "AX 전환 AI Agent 플랫폼",
+        "ai-authority-evidence-plane": "제조·공정기술 의사결정 보조 시스템",
         "deep-learning-modeling": "제조 현장 AI 모델 가이드북",
         "ontology-construction": "제조 지식 검색 LLM WIKI",
         "wet-process-standardization": "표면처리 프로젝트 요약"
@@ -126,7 +126,7 @@
       brandAria: "Go to the portfolio home",
       navAria: "Portfolio navigation",
       nav: { about: "About", projects: "Projects", experience: "Experience", skills: "Core Skills", education: "Education", cases: "Technical Cases" },
-      groups: { manufacturing: "Manufacturing Results", judgment: "Failure Case", dx: "Manufacturing DX", ax: "Manufacturing AX", personal: "Personal Projects" },
+      groups: { manufacturing: "Manufacturing Results", judgment: "Failure Case", dx: "Manufacturing DX", ax: "Manufacturing AX", personal: "Personal Projects", industry: "Industry-Linked AI" },
       companies: {
         "amat-akt-qual": "YMC", "battery-2170-pilot": "Kumyang", "battery-25p-lfp-development": "Kumyang",
         "battery-4695-production-transition": "Kumyang", "battery-tabless-concept": "Kumyang", "can-supplier-pilot-transition": "Kumyang",
@@ -139,8 +139,8 @@
         "amat-akt-qual": "Global Equipment-Maker Technical & Quality Qual Audit Approval",
         "battery-2170-pilot": "2170 Mass-Production Yield Stabilization",
         "battery-25p-lfp-development": "LFP Power Cell Development",
-        "battery-4695-production-transition": "4695 Assembly-Line Recovery and Production Readiness",
-        "battery-tabless-concept": "2170 Tabless Cell Development (Pilot Lv)",
+        "battery-4695-production-transition": "4695 Assembly-Line Equipment Recovery and Controlled Production",
+        "battery-tabless-concept": "2170 Tabless Cell Pre-Manufacturing Validation (A Sample)",
         "can-supplier-pilot-transition": "2170 Can Supplier Dual-Sourcing Project",
         "diffuser-scaleup-failure": "Diffuser Scale-Up Production Introduction Failure",
         "giga-press-dx": "GIGA Press Virtual Factory Expansion",
@@ -149,7 +149,7 @@
         "robot-json-omniverse": "Indy7 Digital Twin",
         "robot-overhaul-standardization": "Vacuum Robot Overhaul Standardization",
         "welding-vision-ai": "Welding Vision AI Decision Criteria",
-        "ai-authority-evidence-plane": "AX Transformation AI Agent Platform",
+        "ai-authority-evidence-plane": "Manufacturing & Process Decision-Support System",
         "deep-learning-modeling": "Manufacturing-Site AI Model Guidebook",
         "ontology-construction": "Manufacturing Knowledge Search LLM Wiki",
         "wet-process-standardization": "Surface-Treatment Project Summary"
@@ -180,16 +180,16 @@
       tableScrollAria: "표 가로 스크롤 영역",
       homeHeroTitle: "데이터를 기반으로 현상을 분석하고 문제를 해결해 왔습니다.",
       homeHeroTitleLines: ["데이터를 기반으로 현상을 분석하고", "문제를 해결해 왔습니다."],
-      homeHeroDescription: "데이터를 기반으로 현상을 분석하고, 근본적인 문제를 해결하는 10년 차 제조·공정 엔지니어입니다. 이차전지 및 디스플레이 부품 제조 현장에서 직관적인 조건 변경을 지양하고, 설비 상태와 측정 시스템(MSA) 검증을 문제 해결의 출발점으로 삼아왔습니다. 2170 배터리 라인에서는 4M 대조 시험과 Vision 검사기준 조정을 포함한 공정 개선을 진행했으며, 2024년 12월 월평균 실질 양품수율은 98.7%를 기록했습니다. 검증된 데이터는 항상 Recipe와 QCP, P-FMEA 등 표준으로 문서화하여 만성 로스를 개선하였습니다.",
-      portraitDomain: "배터리·디스플레이·진공로봇 Domain지식",
+      homeHeroDescription: "이차전지 조립라인, 디스플레이 공정부품, 진공 이송로봇 현장에서 9년 4개월간 공정 개발과 설비 인수, 양산 안정화를 맡았습니다. 공정 문제가 생기면 조건부터 바꾸지 않고 수율 집계 기준과 측정 시스템(MSA), 설비 정렬 상태부터 확인합니다. 2170 원통형 배터리 라인에서는 공정별 5M+1E 비교 시험과 Vision 검사기준 재설정을 진행해 2024년 12월 팀 월평균 실질 양품수율 98.7% 달성에 기여했고, 확인된 조건은 Recipe·작업표준서·QCP·P-FMEA에 반영했습니다.",
+      portraitDomain: "배터리 · 디스플레이 · 진공로봇 현장 실무",
       yieldChartStartLabel: "2170 월평균 실질 양품수율",
       yieldChartEndLabel: "2024년 12월",
       yieldChartTitle: "2170 월평균 실질 양품수율",
       yieldChartDescription: "2024년 12월 월평균 실질 양품수율 98.7%.",
       yieldFeaturedResult: "2024년 12월 월평균 실질 양품수율 98.7%",
       yieldExperience: "생산·품질·설비·개발의 담당·기한·재시험 기준을 운영해 2024년 12월 월평균 실질 양품수율 98.7%의 팀 결과에 기여하고 MSA 기준·SOP·QCP·P-FMEA·검사기준을 직접 개정",
-      featuredDescription: "제조 개선과 데이터 활용을 다룬 핵심 프로젝트 6건입니다.",
-      featuredNote: "대표 프로젝트 6건을 먼저 보여드립니다. 전체 프로젝트는 기술사례 목록에서 확인할 수 있습니다.",
+      featuredDescription: "제조 개선, 데이터 활용과 산업 연계 AI 프로젝트 7건입니다.",
+      featuredNote: "대표 프로젝트 7건을 먼저 보여드립니다. 전체 프로젝트는 기술사례 목록에서 확인할 수 있습니다.",
       detailDocumentSuffix: "기술사례",
       backToGallery: "전체 기술사례로 돌아가기",
       detailFooter: "제조·공정기술 프로젝트 기술사례",
@@ -227,18 +227,18 @@
       tableSuffix: " table",
       tocAria: "Page contents",
       tableScrollAria: "Horizontally scrollable table",
-      homeHeroTitle: "I use data to analyze shop-floor conditions and solve the underlying problems.",
-      homeHeroTitleLines: ["I use data to analyze shop-floor conditions", "and solve the underlying problems."],
-      homeHeroDescription: "I am a manufacturing and process engineer with 10 years of experience analyzing shop-floor conditions with data and solving root causes. Across battery and display-component manufacturing, I avoid changing process settings on intuition alone and begin with equipment condition and measurement system analysis (MSA). On a 2170 battery line, I carried out process improvements that included controlled 4M comparison trials and adjustments to Vision inspection criteria. The line recorded a monthly average good-cell yield of 98.7% in December 2024. I documented verified conditions in Recipes, QCPs, P-FMEAs, and related standards to eliminate chronic losses.",
-      portraitDomain: "Domain knowledge in batteries, displays, and vacuum robots",
+      homeHeroTitle: "Analyzing shop-floor conditions with data to solve root causes.",
+      homeHeroTitleLines: ["Analyzing shop-floor conditions with data", "to solve root causes."],
+      homeHeroDescription: "Across nine years and four months in cylindrical and prismatic battery lines, display process components, and vacuum transfer robots, I have handled process development, equipment FAT/SAT, and production stabilization. When defects occur, I verify yield definitions, measurement system reliability (MSA), and mechanical alignment before changing process parameters. On the 2170 battery line, controlled 5M+1E trials and Vision criteria updates contributed to a 98.7% monthly average good-cell yield in December 2024, with verified settings standardized across Recipes, SOPs, QCPs, and P-FMEAs.",
+      portraitDomain: "Battery · Display · Vacuum-Robot Field Engineering",
       yieldChartStartLabel: "2170 monthly average good-cell yield",
       yieldChartEndLabel: "December 2024",
       yieldChartTitle: "2170 monthly average good-cell yield",
       yieldChartDescription: "Monthly average good-cell yield of 98.7% in December 2024.",
       yieldFeaturedResult: "98.7% monthly average good-cell yield · December 2024",
       yieldExperience: "Managed cross-team owners, deadlines, and retest criteria, contributing to the December 2024 team result of 98.7% monthly average good-cell yield; directly revised MSA criteria, SOP, QCP, P-FMEA, and inspection standards.",
-      featuredDescription: "Six selected projects in manufacturing improvement and data application.",
-      featuredNote: "These six projects are shown first. The complete portfolio is available under Technical Cases.",
+      featuredDescription: "Seven selected projects in manufacturing improvement, data application, and industry-linked AI.",
+      featuredNote: "These seven projects are shown first. The complete portfolio is available under Technical Cases.",
       detailDocumentSuffix: "Case Study",
       backToGallery: "Back to All Case Studies",
       detailFooter: "Manufacturing & process engineering project case study",
@@ -282,17 +282,20 @@
     "ncm-pre-forming-validation": "2023.11–2024.05",
     "oled-anodizing-development": "2017.01–2018.10",
     "robot-overhaul-standardization": "2019.10–2022.03",
-    "wet-process-standardization": "2016.03–2021.01"
+    "wet-process-standardization": "2016.03–2021.01",
+    "gait-check": "2026.11.02–11.26"
   });
 
   const projectOrderByFilter = Object.freeze({
     all: ["battery-2170-pilot", "ncm-fat-sat", "amat-akt-qual", "ai-authority-evidence-plane"],
     manufacturing: ["battery-2170-pilot", "battery-4695-production-transition", "ncm-fat-sat", "wet-process-standardization"],
     ax: ["ai-authority-evidence-plane", "deep-learning-modeling", "ontology-construction"],
-    personal: ["ai-seolbi-learning-platform", "ai-unemployment-qna"]
+    personal: ["ai-seolbi-learning-platform", "ai-unemployment-qna"],
+    industry: ["gait-check"]
   });
 
   function inferProjectGroup(id) {
+    if (id === "gait-check") return "industry";
     if (id === "diffuser-scaleup-failure") return "judgment";
     if (["cell-production-tracking", "giga-press-dx", "robot-json-omniverse", "welding-vision-ai"].includes(id)) return "dx";
     if (["ai-authority-evidence-plane", "deep-learning-modeling", "ontology-construction"].includes(id)) return "ax";
@@ -318,10 +321,10 @@
       code: `P${String(index + 1).padStart(2, "0")}`,
       group,
       templateName: article?.querySelector(".portfolio-article__eyebrow")?.textContent.trim() || (locale === "ko" ? "프로젝트 상세" : "Project Detail"),
-      title: approvedProjectTitles[id] || sourceTitle,
+      title: approvedProjectTitles[id] || entry.cardTitle || sourceTitle,
       stage,
       stageTone: inferStageTone(stage),
-      lead: article?.querySelector(".portfolio-article__lead")?.textContent.trim() || (locale === "ko" ? "현재 공개 사례의 전체 본문을 보존한 상세 페이지입니다." : "This detail page preserves the complete text of the current public case."),
+      lead: entry.cardLead || article?.querySelector(".portfolio-article__lead")?.textContent.trim() || (locale === "ko" ? "현재 공개 사례의 전체 본문을 보존한 상세 페이지입니다." : "This detail page preserves the complete text of the current public case."),
       company: projectCompany[id] || "",
       catalogPeriod: projectPeriod[id] || "",
       featured: id === "battery-2170-pilot"
@@ -447,6 +450,7 @@
   }
 
   function getCardSecondaryLabel(project) {
+    if (project.group === "industry") return project.catalogPeriod;
     if (["manufacturing", "judgment"].includes(project.group)) {
       return [project.company, project.catalogPeriod].filter(Boolean).join(" · ");
     }
@@ -488,7 +492,8 @@
       ["judgment", ui().filters.judgment],
       ["dx", ui().filters.dx],
       ["ax", ui().filters.ax],
-      ["personal", ui().filters.personal]
+      ["personal", ui().filters.personal],
+      ["industry", groupLabels.industry]
     ];
 
     app.innerHTML = `
@@ -625,7 +630,7 @@
 
   function sourceTocHeadings(content) {
     return [...content.querySelectorAll("h2")]
-      .filter((heading) => !heading.closest(".project-resources"));
+      .filter((heading) => !heading.closest(".project-resources") && !heading.classList.contains("portfolio-case-study__work-title"));
   }
 
   function buildSourceToc(content, variant = "desktop") {
@@ -640,7 +645,8 @@
       if (!heading.id) heading.id = `source-section-${index + 1}`;
       const link = document.createElement("a");
       link.href = `#${heading.id}`;
-      link.textContent = `${String(index + 1).padStart(2, "0")} ${heading.textContent.trim()}`;
+      const cleanLabel = heading.textContent.trim().replace(/^\d+\.\s+/, "");
+      link.textContent = `${String(index + 1).padStart(2, "0")} ${cleanLabel}`;
       links.append(link);
     });
 
